@@ -1,0 +1,89 @@
+/* Full-screen background */
+.register-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('/assets/images/login.jpg') no-repeat center center/cover;
+  font-family: Arial, sans-serif;
+}
+
+/* Glass effect box */
+.register-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  width: 500px;
+  text-align: center;
+}
+
+.register-box h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+/* Input groups */
+.input-group {
+  position: relative;
+  margin: 15px 0;
+}
+
+.input-group input {
+  width: 75%;
+  padding: 12px 12px 12px 40px; /* space for icon */
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+/* Icons inside input */
+.input-group .icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #555;
+  pointer-events: none;
+}
+
+/* Messages */
+.error {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.success {
+  color: #4caf50;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+/* Button */
+.btn {
+  background: #fff;
+  color: #0d6efd; /* Blue for Register */
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ddd;
+}
+
+/* Register text */
+.register-text {
+  margin-top: 15px;
+  font-size: 14px;
+}

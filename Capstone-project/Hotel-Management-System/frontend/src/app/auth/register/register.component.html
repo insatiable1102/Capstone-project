@@ -1,0 +1,37 @@
+<div class="register-container">
+  <div class="register-box">
+    <h2>Register</h2>
+    <form>
+      <!-- Username -->
+      <div class="input-group">
+        <span class="icon">👤</span>
+        <input [(ngModel)]="username" name="username" placeholder="Username" required />
+      </div>
+
+      <!-- Password -->
+      <div class="input-group">
+        <span class="icon">🔒</span>
+        <input [(ngModel)]="password" name="password" type="password" placeholder="Password" required />
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="input-group">
+        <span class="icon">✅</span>
+        <input [(ngModel)]="confirmPassword" name="confirmPassword" type="password" placeholder="Confirm Password" required />
+      </div>
+
+      <!-- Error and Success Messages -->
+      <p class="error" *ngIf="errorMessage">{{errorMessage}}</p>
+      <p class="success" *ngIf="successMessage">{{successMessage}}</p>
+
+      <!-- Register button -->
+      <button type="button" (click)="register()" class="btn">Register</button>
+
+      <!-- Already have account -->
+      <p class="register-text">
+        Already have an account? <a routerLink="/login">Login here</a>
+      </p>
+    </form>
+  </div>
+</div>
+

@@ -1,0 +1,74 @@
+.room-form {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.2);
+}
+
+.room-form input,
+.room-form textarea,
+.room-form button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Custom Dropdown */
+.custom-dropdown {
+  position: relative;
+  margin: 10px 0;
+}
+
+.custom-dropdown .selected {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 8px;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.custom-dropdown .selected img {
+  width: 40px;
+  height: 30px;
+  margin-right: 10px;
+  border-radius: 4px;
+}
+
+.custom-dropdown .options {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fff;
+  z-index: 10;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+}
+
+.custom-dropdown .option {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.custom-dropdown .option:hover {
+  background: #f0f0f0;
+}
+
+.custom-dropdown .option img {
+  width: 40px;
+  height: 30px;
+  margin-right: 10px;
+  border-radius: 4px;
+}
+
+

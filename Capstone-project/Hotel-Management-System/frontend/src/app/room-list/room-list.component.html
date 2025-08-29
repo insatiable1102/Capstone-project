@@ -1,0 +1,22 @@
+<div class="search-container"> 
+  <input [(ngModel)]="searchQuery" placeholder="🔍 Search rooms..." />
+  <button (click)="searchRooms()">Search</button>
+</div>
+
+<div class="room-grid">
+  <div class="room-card" *ngFor="let room of rooms">
+    <!-- Room Image -->
+    <img [src]="room.imageUrl" alt="{{room.roomType}}" class="room-image" />
+
+    <!-- Room Details -->
+    <div class="room-details">
+      <h3>Room {{ room.roomNumber }} - {{ room.roomType }}</h3>
+      <p class="description">{{ room.description }}</p>
+      <p class="price"><b>Price:</b> {{ room.price | currency:'INR' }}</p>
+    </div>
+
+    <!-- Actions -->
+    <button class="delete-btn" (click)="deleteRoom(room.id)">❌ Delete</button>
+  </div>
+</div>
+

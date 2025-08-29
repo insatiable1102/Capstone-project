@@ -1,0 +1,47 @@
+<h2>Add Room</h2>
+<form (ngSubmit)="addRoom()" class="room-form">
+  
+  <!-- Room Number -->
+  <input 
+    type="number" 
+    placeholder="Room Number" 
+    [(ngModel)]="room.roomNumber" 
+    name="roomNumber" 
+    required 
+  />
+
+  <!-- Custom Dropdown -->
+  <div class="custom-dropdown">
+    <div class="selected" (click)="toggleDropdown()">
+      <img [src]="selectedImage" alt="Room" *ngIf="selectedImage"/>
+      <span>{{ room.roomType || 'Select Room Type' }}</span>
+    </div>
+    <div class="options" *ngIf="dropdownOpen">
+      <div class="option" *ngFor="let type of roomTypes" 
+           (click)="selectRoomType(type)">
+        <img [src]="type.image" alt="{{type.name}}">
+        <span>{{ type.name }}</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Price -->
+  <input 
+    type="number" 
+    placeholder="Price (₹)" 
+    [(ngModel)]="room.price" 
+    name="price" 
+    required 
+  />
+
+  <!-- Description -->
+  <textarea 
+    placeholder="Description" 
+    [(ngModel)]="room.description" 
+    name="description">
+  </textarea>
+
+  <!-- Submit Button -->
+  <button type="submit">➕ Add Room</button>
+</form>
+
